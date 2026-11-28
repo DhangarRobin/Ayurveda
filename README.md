@@ -16,6 +16,8 @@ npm run build      # production build in /dist
 Pushing to `main` automatically builds and deploys the site with GitHub Actions:
 https://dhangarrobin.github.io/Ayurveda/
 
+The published site is a marketing-only preview. Login, registration, and account routes are disabled; product and commission details are illustrative. Do not collect real personal or payment information until a secure backend is connected.
+
 ## Demo logins (mock mode)
 
 | Panel     | ID       | Password   |

@@ -66,8 +66,8 @@ export default function Home() {
     <div className="min-h-screen bg-[#fffaf4] text-[#1d2b22]">
       <div className="border-b border-emerald-900 bg-[#173b2a] text-[11px] text-emerald-50/85">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2 sm:px-6 lg:px-8">
-          <span>{t('Everyday products. A network that grows together.')}</span>
-          <span className="hidden sm:inline">{t('Transparent partner commissions')}</span>
+          <span>{t('Preview only: account access and registration are disabled.')}</span>
+          <span className="hidden sm:inline">{t('Product and commission details are illustrative.')}</span>
         </div>
       </div>
 
@@ -108,12 +108,9 @@ export default function Home() {
               />
             </form>
             <LanguageToggle className="!border-slate-200 !bg-white !text-slate-700" />
-            <Link to="/login" className="hidden rounded-full px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100 sm:inline-flex">
-              {t('Login')}
-            </Link>
-            <Link to="/register" className="rounded-full bg-orange-500 px-3.5 py-2 text-xs font-extrabold text-white transition hover:bg-orange-600 sm:px-4">
+            <a href="#partners" className="rounded-full bg-orange-500 px-3.5 py-2 text-xs font-extrabold text-white transition hover:bg-orange-600 sm:px-4">
               {t('Join')}
-            </Link>
+            </a>
           </div>
         </div>
       </header>
@@ -136,9 +133,9 @@ export default function Home() {
               <a href="#products" className="inline-flex items-center gap-2 rounded-full bg-orange-500 px-5 py-3 text-xs font-extrabold text-white shadow-lg shadow-orange-500/20 transition hover:bg-orange-600">
                 {t('Explore packs')} <ArrowRight className="h-4 w-4" />
               </a>
-              <Link to="/register" className="inline-flex items-center gap-2 rounded-full border border-emerald-800/20 px-5 py-3 text-xs font-bold text-emerald-900 transition hover:bg-emerald-50">
+              <a href="#partners" className="inline-flex items-center gap-2 rounded-full border border-emerald-800/20 px-5 py-3 text-xs font-bold text-emerald-900 transition hover:bg-emerald-50">
                 {t('Join the partner network')}
-              </Link>
+              </a>
             </div>
           </div>
           <div className="grid grid-cols-3 gap-2 sm:gap-3">
@@ -234,9 +231,9 @@ export default function Home() {
                     <h3 className="mt-1.5 text-base font-extrabold">{t(product.name)}</h3>
                     <div className="mt-4 flex items-center justify-between gap-3">
                       <p className="text-xl font-extrabold text-emerald-800">{inr(product.price)}</p>
-                      <Link to="/login" className="inline-flex items-center gap-1.5 rounded-full bg-orange-500 px-3.5 py-2.5 text-[10px] font-bold text-white transition hover:bg-orange-600 sm:text-xs">
-                        {t('Partner login')} <ArrowRight className="h-3.5 w-3.5" />
-                      </Link>
+                      <a href="#partners" className="inline-flex items-center gap-1.5 rounded-full bg-orange-500 px-3.5 py-2.5 text-[10px] font-bold text-white transition hover:bg-orange-600 sm:text-xs">
+                        {t('Partner program')} <ArrowRight className="h-3.5 w-3.5" />
+                      </a>
                     </div>
                   </div>
                 </article>
@@ -310,9 +307,9 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <Link to="/register" className="mt-7 inline-flex items-center gap-2 rounded-full bg-orange-500 px-5 py-3 text-xs font-extrabold text-white shadow-lg shadow-orange-500/20 transition hover:bg-orange-600">
-            {t('Join the partner network')} <ArrowRight className="h-4 w-4" />
-          </Link>
+          <a href="#how-it-works" className="mt-7 inline-flex items-center gap-2 rounded-full bg-orange-500 px-5 py-3 text-xs font-extrabold text-white shadow-lg shadow-orange-500/20 transition hover:bg-orange-600">
+            {t('How it works')} <ArrowRight className="h-4 w-4" />
+          </a>
         </div>
       </section>
 
@@ -338,16 +335,16 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-6 px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
           <div className="max-w-2xl">
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-orange-100">{t('Build your team')}</p>
-            <h2 className="mt-2 text-2xl font-extrabold text-white sm:text-3xl">{t('Join a growing partner network')}</h2>
-            <p className="mt-2 text-sm leading-6 text-white/85">{t('Create your ID and explore the partner dashboard.')}</p>
+            <h2 className="mt-2 text-2xl font-extrabold text-white sm:text-3xl">{t('Explore our partner network')}</h2>
+            <p className="mt-2 text-sm leading-6 text-white/85">{t('Review partner tiers and learn how the program works.')}</p>
           </div>
           <div className="flex gap-3">
-            <Link to="/register" className="rounded-full bg-white px-5 py-3 text-xs font-extrabold text-orange-700 transition hover:bg-orange-50">
-              {t('Create your ID')}
-            </Link>
-            <Link to="/login" className="rounded-full border border-white/50 px-5 py-3 text-xs font-bold text-white transition hover:bg-white/10">
-              {t('Login')}
-            </Link>
+            <a href="#partners" className="rounded-full bg-white px-5 py-3 text-xs font-extrabold text-orange-700 transition hover:bg-orange-50">
+              {t('Partner program')}
+            </a>
+            <a href="#how-it-works" className="rounded-full border border-white/50 px-5 py-3 text-xs font-bold text-white transition hover:bg-white/10">
+              {t('How it works')}
+            </a>
           </div>
         </div>
       </section>
@@ -369,10 +366,10 @@ export default function Home() {
             </div>
           </div>
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-wide text-orange-300">{t('Your account')}</p>
+            <p className="text-xs font-extrabold uppercase tracking-wide text-orange-300">{t('For partners')}</p>
             <div className="mt-3 flex flex-col items-start gap-2 text-xs text-emerald-50/75">
-              <Link to="/login" className="hover:text-orange-200">{t('Login')}</Link>
-              <Link to="/register" className="hover:text-orange-200">{t('Create your ID')}</Link>
+              <a href="#partners" className="hover:text-orange-200">{t('Partner program')}</a>
+              <a href="#how-it-works" className="hover:text-orange-200">{t('How it works')}</a>
             </div>
           </div>
         </div>
