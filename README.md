@@ -11,6 +11,11 @@ npm run dev        # http://localhost:5173
 npm run build      # production build in /dist
 ```
 
+## GitHub Pages
+
+Pushing to `main` automatically builds and deploys the site with GitHub Actions:
+https://dhangarrobin.github.io/Ayurveda/
+
 ## Demo logins (mock mode)
 
 | Panel     | ID       | Password   |
